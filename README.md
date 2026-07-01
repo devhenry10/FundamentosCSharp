@@ -1,17 +1,34 @@
-﻿
-Guna.UI2 WinForms is the suite for creating groundbreaking desktop app UI. It is for developers targeting the .NET Windows Forms platform. 
+💻 ProjetoTeste-CSharp
 
-## .NET
-- .NET Framework v4.0 or higher
-- .NETCoreApp 3.1 or higher
-- .NET 6
-- .NET 7
+Projeto desenvolvido durante o curso de **Programador de Sistemas**, utilizando **C# Windows Forms**.
 
-## IDE
-- Visual Studio 2012 or higger
- 
-## Links
-- [Homepage](https://gunaui.com/)  
-- [Demos](https://gunaui.com/demos/)
-- [Nuget Profile](https://www.nuget.org/profiles/Sobatdata)
-- [Youtube](https://www.youtube.com/@gunaui4933/)
+O objetivo deste projeto é praticar os principais conceitos da linguagem C# e da lógica de programação por meio de exercícios práticos.
+
+## 📚 Conteúdo
+
+- Sistema Financeiro (Cashback e Bloqueio de Saldo)
+- Eleição (Voto Obrigatório e Facultativo)
+- Mês do Ano
+- Categoria de Futebol por Idade
+
+## 🛠️ Tecnologias Utilizadas
+
+- C#
+- .NET Framework
+- Windows Forms
+- Visual Studio 2022
+
+## 🎯 Conceitos Aplicados
+
+- Estruturas condicionais (if/else e switch)
+- Tratamento de exceções (try/catch)
+- MessageBox
+- Validação de dados
+- Conversão de tipos
+- Operadores lógicos e relacionais
+- Variáveis
+- Métodos
+- Lógica de programação
+
+ ## 👨‍💻 Desenvolvedor
+Henry Gomes Moraes
